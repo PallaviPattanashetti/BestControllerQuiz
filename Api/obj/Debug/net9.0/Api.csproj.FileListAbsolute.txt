@@ -1,0 +1,8 @@
+/Users/pallavipraveen/Documents/Level-2/feb-assignments/BestControllerQuiz/Api/obj/Debug/net9.0/Api.csproj.AssemblyReference.cache
+/Users/pallavipraveen/Documents/Level-2/feb-assignments/BestControllerQuiz/Api/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/pallavipraveen/Documents/Level-2/feb-assignments/BestControllerQuiz/Api/obj/Debug/net9.0/Api.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pallavipraveen/Documents/Level-2/feb-assignments/BestControllerQuiz/Api/obj/Debug/net9.0/Api.AssemblyInfoInputs.cache
+/Users/pallavipraveen/Documents/Level-2/feb-assignments/BestControllerQuiz/Api/obj/Debug/net9.0/Api.AssemblyInfo.cs
+/Users/pallavipraveen/Documents/Level-2/feb-assignments/BestControllerQuiz/Api/obj/Debug/net9.0/Api.csproj.CoreCompileInputs.cache
+/Users/pallavipraveen/Documents/Level-2/feb-assignments/BestControllerQuiz/Api/obj/Debug/net9.0/Api.MvcApplicationPartsAssemblyInfo.cs
+/Users/pallavipraveen/Documents/Level-2/feb-assignments/BestControllerQuiz/Api/obj/Debug/net9.0/Api.MvcApplicationPartsAssemblyInfo.cache
